@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "3f08a33ff8634c59",
+    "type": "split",
+    "children": [
+      {
+        "id": "d444a5daddd7a26b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b75949d39d32919",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "fce3326847a70bcb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "books/Tales of Terror and Mystery.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tales of Terror and Mystery"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ea776669e3deb609",
+    "type": "split",
+    "children": [
+      {
+        "id": "146d9c55ed670e28",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "561278d0139471ef",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b2ef04634838bc3a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "db1b33eafbdd7d39",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "67b30a9dbab18e3a",
+    "type": "split",
+    "children": [
+      {
+        "id": "fda291daa594c9c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "402cf4568290ceb7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "books/Tales of Terror and Mystery.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Tales of Terror and Mystery"
+            }
+          },
+          {
+            "id": "aa595ed48185c864",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "24c7d51cee3f7de6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cd471fd5e7a6c4d9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d7923635949eea95",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fce3326847a70bcb",
+  "lastOpenFiles": [
+    "themes/Authoritarianism.md",
+    "themes/Dystopian Society.md",
+    "themes/Fantasy.md",
+    "themes/Politics.md",
+    "themes/Psychology.md",
+    "themes/Science Fiction.md",
+    "themes/War.md",
+    "themes/Romance.md",
+    "themes/Crime.md",
+    "books/Das Schloß.md",
+    "books/Cricket in Times Square.md",
+    "books/Chronicles of Avonlea.md",
+    "books/Charlotte's Web.md",
+    "books/Cell.md",
+    "books/Cat Among the Pigeons.md",
+    "books/Cards on the Table.md",
+    "books/Burmese Days.md",
+    "themes/Gender & Feminism.md",
+    "themes",
+    "books/雪国.md",
+    "books/海辺のカフカ.md",
+    "books/Ὀδύσσεια.md",
+    "books/Ἰλιάς.md",
+    "books/Ἀπολογία Σωκράτους.md",
+    "books/Ἀνάβασις.md",
+    "books/कामसूत्र.md",
+    "books/Три сестры.md",
+    "books"
+  ]
+}
